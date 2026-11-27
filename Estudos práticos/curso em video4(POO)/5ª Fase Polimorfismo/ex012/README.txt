@@ -22,3 +22,12 @@
     'POLI'+'MORFO' ---># EXECUTA CONCATENAÇÃO
     [3,5] + [2,4] ----># JUNTA AS LISTAS NUMA SÓ
 ------------------------------------------------------------------------------
+POLIMORFISMO DE INCLUSÃO
+    OVERRIDE / SUBTYPING
+    R: é quando um método sobreescreve um método da mãe
+
+POLIMORFISMO DE SOBRECARGA
+    Ad-Hoc Overloading
+    R: o polimorfismo de sobrecarga é para finalidade de sobrecarga
+
+
